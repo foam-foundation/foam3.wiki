@@ -4,12 +4,12 @@ List of changes from FOAM2 to FOAM3:
 * Removed MCW support.
 * Removed com.google.foam.experimental package.
 * Allow for short-form entering of method arguments as comma separated lists. Ex. 'Context x, DAO dao'.
+* Removed foam.MOP support.
 
 
 Proposed changes:
 * Rename foam.core to foam.lang or foam.model or ???.
 * Rename foam.nanos to foam.core.
-* Remove MOP support. Check if used.
 * Create a new experimental package.
 * Unify com.google.foam.demos and com.foamdev.
 * Rename com.google.flow to something else and move to under foamdev.
