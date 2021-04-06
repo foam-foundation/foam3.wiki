@@ -15,3 +15,4 @@ Proposed changes:
 * Move 'org' and 'io' packages to thirdparty.
 * Move many models out of files.js and into specialized lists.
 * Unify files.js format with foam.CLASS(requires:)
+* Remove deprecated methods from U2 and elsewhere.
