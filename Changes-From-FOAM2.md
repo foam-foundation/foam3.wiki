@@ -16,3 +16,6 @@ Proposed changes:
 * Move many models out of files.js and into specialized lists.
 * Unify files.js format with foam.CLASS(requires:)
 * Remove deprecated methods from U2 and elsewhere.
+
+See: [Discussion](https://groups.google.com/g/foam-framework-discuss/c/6TqS6vQR8h0)
+
