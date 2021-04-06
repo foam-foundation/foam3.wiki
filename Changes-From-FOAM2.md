@@ -18,6 +18,7 @@ Proposed changes:
 * Remove deprecated methods from U2 and elsewhere.
 * Rename NSpec to Service.
 * Allow for short-form entering of method arguments, including types.
+* Unify XYZByExamples with examples.
 
 See: [Discussion](https://groups.google.com/g/foam-framework-discuss/c/6TqS6vQR8h0)
 
