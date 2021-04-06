@@ -3,6 +3,7 @@ List of changes from FOAM2 to FOAM3:
 * Removed Polymer support.
 * Removed MCW support.
 * Removed com.google.foam.experimental package.
+* Allow for short-form entering of method arguments as comma separated lists. Ex. 'Context x, DAO dao'.
 
 
 Proposed changes:
@@ -17,7 +18,6 @@ Proposed changes:
 * Unify files.js format with foam.CLASS(requires:)
 * Remove deprecated methods from U2 and elsewhere.
 * Rename NSpec to Service.
-* Allow for short-form entering of method arguments, including types.
 * Unify XYZByExamples with examples.
 
 See: [Discussion](https://groups.google.com/g/foam-framework-discuss/c/6TqS6vQR8h0)
