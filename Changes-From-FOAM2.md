@@ -3,3 +3,15 @@ List of changes from FOAM2 to FOAM3:
 * Removed Polymer support.
 * Removed MCW support.
 * Removed com.google.foam.experimental package.
+
+
+Proposed changes:
+* Rename foam.core to foam.lang or foam.model or ???.
+* Rename foam.nanos to foam.core.
+* Remove MOP support. Check if used.
+* Create a new experimental package.
+* Unify com.google.foam.demos and com.foamdev.
+* Rename com.google.flow to something else and move to under foamdev.
+* Move 'org' and 'io' packages to thirdparty.
+* Move many models out of files.js and into specialized lists.
+* Unify files.js format with foam.CLASS(requires:)
