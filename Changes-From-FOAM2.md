@@ -17,6 +17,7 @@ Proposed changes:
 * Unify files.js format with foam.CLASS(requires:)
 * Remove deprecated methods from U2 and elsewhere.
 * Rename NSpec to Service.
+* Allow for short-form entering of method arguments, including types.
 
 See: [Discussion](https://groups.google.com/g/foam-framework-discuss/c/6TqS6vQR8h0)
 
