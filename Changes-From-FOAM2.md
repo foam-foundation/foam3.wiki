@@ -13,7 +13,7 @@ Proposed changes:
 * Create a new experimental package.
 * Unify com.google.foam.demos and com.foamdev.
 * Rename com.google.flow to something else and move to under foamdev.
-* Move 'org' and 'io' packages to thirdparty.
+* Move 'org' and 'io' packages to 'thirdparty' or 'ext'.
 * Move many models out of files.js and into specialized lists.
 * Unify files.js format with foam.CLASS(requires:)
 * Remove deprecated methods from U2 and elsewhere.
