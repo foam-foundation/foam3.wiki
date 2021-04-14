@@ -8,6 +8,7 @@ List of changes from FOAM2 to FOAM3:
 
 
 Proposed changes:
+* Rename U2 internal properties and methods (like load()) to make clear which are public/internal and to avoid conflicts with common names
 * Rename foam.core to foam.lang or foam.model or ???.
 * Rename foam.nanos to foam.core.
 * Create a new experimental package.
