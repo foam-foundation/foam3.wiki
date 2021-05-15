@@ -8,6 +8,7 @@ List of changes from FOAM2 to FOAM3:
 
 
 Proposed changes:
+* FOAM2 has two validation systems: the validate() method on FObject which throws an Exception, and the validateObject()/errors_ system defined in Validation.js. The two should be unified.
 * Remove support for function comments as multi-line strings.
 * Rename U2 internal properties and methods (like load()) to make clear which are public/internal and to avoid conflicts with common names
 * Rename foam.core to foam.lang or foam.model or ???.
