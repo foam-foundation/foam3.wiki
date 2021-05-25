@@ -5,6 +5,7 @@ List of changes from FOAM2 to FOAM3:
 * Removed com.google.foam.experimental package.
 * Allow for short-form entering of method arguments as comma separated lists. Ex. 'Context x, DAO dao'.
 * Removed foam.MOP support.
+* Removed Google Cloud Datastore DAO (com.google.cloud.datastore package). If needed, copy back from FOAM2.
 
 
 Proposed changes:
