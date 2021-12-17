@@ -2,6 +2,7 @@ List of changes from FOAM2 to FOAM3:
 * Removed Angular support.
 * Removed Polymer support.
 * Removed MCW support.
+* Removed ScrollDAOView. Use DAOList instead.
 * Removed com.google.foam.experimental package.
 * Allow for short-form entering of method arguments as comma separated lists. Ex. 'Context x, DAO dao'.
 * Removed foam.MOP support.
