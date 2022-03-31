@@ -1,9 +1,9 @@
 ### FScript
-FScripParser is a parser that parses a string into Predicate or Expression.
+FScripParser is a parser that parses a string into a Predicate or Expression.
 
 FScript is an Expression class(later to be refactor to both: predicate and expression, doc to be updated) and has a method `f(Object o)`.
 The two properties on FScript that can be set are `query` and `prop`.
-`prop` has PropertyInfo type and can be provided at the FScriptParser creation. This property allows for an easier access to the specified property, so you can refer to it as `thisValue` when constructing a query. **Example:**
+`prop` has PropertyInfo type and can be provided at the FScriptParser creation. This property allows for easier access to the specified property, so you can refer to it as `thisValue` when constructing a query. **Example:**
 ```fs = new FScript();
 fs.setProp(foam.nanos.auth.User.GROUP);
 fs.setQuery("thisValue=="foamGroup");
@@ -40,7 +40,7 @@ operations:
 * key exists               key key has a value set. Parsed to Has predicate.
 * key isValid              key is valid. Usually applied to Property of FObjectProperty type that internally define their own validation. Parsed to IsValid predicate.
 
-All operations can be combined by using `AND(&&)/OR(||)` logical operator or parenthesis as well as be negated with `!` sign.
+All operations can be combined by using `AND(&&)/OR(||)` logical operator or parenthesis as well as be negated with the `!` sign.
 Parenthesis get priority over AND operator and And operator gets priority over OR operator.
 **Example:**
 
@@ -48,7 +48,7 @@ Parenthesis get priority over AND operator and And operator gets priority over O
 
 All operations have expressions on both sides of the symbol.
 
-Here is the list of possible expressions(no quotes unless specified):
+Here is the list of possible expressions (no quotes unless specified):
 - number. Any number in the possible range of java/js
 - string. String must be double quoted.
 - true/false/null. Just say true/false/null
@@ -65,7 +65,7 @@ Here is the list of possible expressions(no quotes unless specified):
 
 
 - regex. A regex must be specified in between `/` signs. Example: /[a-z]/
-- field. Any field of the object that is to be evaluated. There is no type checking so it is developer's responsibility to make sure that field has matching type with the other side of operation(if a predicate to be constructed). The field can be nested, for example, if evaluated object has properties of FObjectProperty type, dot(`.`) can be used to refer to deeper level properties. `Example: user.address.regionId=="ON"`
+- field. Any field of the object that is to be evaluated. There is no type checking so it is the developer's responsibility to make sure that field has matching type with the other side of operation(if a predicate to be constructed). The field can be nested, for example, if evaluated object has properties of FObjectProperty type, dot(`.`) can be used to refer to deeper level properties. `Example: user.address.regionId=="ON"`
 - field length. String fields can be used to extract its length by appending `.len`. `Example: user.address.regionId.len<8`
 - enum. Enums must have full path to the enum class itself as well as the name of the Enum value(name or label). `Example: status==foam.nanos.dao.Operation.CREATE` or `Example: status==foam.nanos.dao.Operation.Create`
 - formula. Formula lets you use arithmetic operations with expressions of number type. Possible operations are: `+`, `-`, `*`, `/`.
