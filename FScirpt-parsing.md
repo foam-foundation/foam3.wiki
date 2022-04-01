@@ -1,4 +1,4 @@
-### FScript
+## FScript
 FScripParser is a parser that parses a string into a Predicate or Expression.
 
 FScript is an Expression class(later to be refactor to both: predicate and expression, doc to be updated) and has a method `f(Object o)`.
