@@ -30,15 +30,15 @@ Every symbol in FScript corresponds to either an MLang predicate or an expressio
 
 **Predicates:**
 operations:
-* key>number               key greater than number. Parsed to Gt predicate.
-* key<number               key less than number. Parsed to Lt predicate.
-* key>=number              key greater than number. Parsed to Gte predicate.
-* key>=number              key greater than number. Parsed to Lte predicate.
-* key==value               key equals value. Parsed to Eq predicate.
-* key!=value               key equals value. Parsed to Neq predicate.
-* key~regexPattern         key matches regexPattern. Parsed to RegExp predicate.
-* key exists               key key has a value set. Parsed to Has predicate.
-* key isValid              key is valid. Usually applied to Property of FObjectProperty type that internally define their own validation. Parsed to IsValid predicate.
+* **key>number**               key greater than number. Parsed to Gt predicate.
+* **key<number**               key less than number. Parsed to Lt predicate.
+* **key>=number**              key greater than number. Parsed to Gte predicate.
+* **key>=number**              key greater than number. Parsed to Lte predicate.
+* **key==value**               key equals value. Parsed to Eq predicate.
+* **key!=value**               key equals value. Parsed to Neq predicate.
+* **key~regexPattern**         key matches regexPattern. Parsed to RegExp predicate.
+* **key exists**               key key has a value set. Parsed to Has predicate.
+* **key isValid**              key is valid. Usually applied to Property of FObjectProperty type that internally define their own validation. Parsed to IsValid predicate.
 
 All operations can be combined by using `AND(&&)/OR(||)` logical operator or parenthesis as well as be negated with the `!` sign.
 Parenthesis get priority over AND operator and And operator gets priority over OR operator.
