@@ -6,7 +6,7 @@ The two properties on FScript that can be set are `query` and `prop`.
 `prop` has PropertyInfo type and can be provided at the FScriptParser creation. This property allows for easier access to the specified property, so you can refer to it as `thisValue` when constructing a query. **Example:**
 ```fs = new FScript();
 fs.setProp(foam.nanos.auth.User.GROUP);
-fs.setQuery("thisValue=="foamGroup");
+fs.setQuery("thisValue==\"foamGroup\"");
 var user = new User();
 user.setGroup("foamGroup");
 fs.f(user); // output true
@@ -14,7 +14,8 @@ user.setGroup("someOtherGroup");
 fs.f(user); // output false
 ```
 Note, FScript internally creates FScriptParser and PStream to parse the query and evaluate the object, however you can directly use FScriptParser, **Example:**
-```var sps    = new foam.lib.parse.StringPStream();
+```
+var sps    = new foam.lib.parse.StringPStream();
 var parser = new foam.parse.FScriptParser(foam.nanos.auth.User.GROUP);
 var px = new foam.lib.parse.ParserContextImpl();
 sps.setString("thisValue==\"foamGroup\");
