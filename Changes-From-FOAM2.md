@@ -7,6 +7,8 @@ List of changes from FOAM2 to FOAM3:
 * Allow for short-form entering of method arguments as comma separated lists. Ex. 'Context x, DAO dao'.
 * Removed foam.MOP support.
 * Removed Google Cloud Datastore DAO (com.google.cloud.datastore package). If needed, copy back from FOAM2.
+* The polyfill library poly.js file has been removed.
+* The continuation passing library cps.js file has been removed.
 
 
 Proposed changes:
