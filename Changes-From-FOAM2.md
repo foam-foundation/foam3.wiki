@@ -1,6 +1,7 @@
 List of changes from FOAM2 to FOAM3:
 * Removed Angular support.
 * Removed Polymer support.
+* Removed DatastoreDAO.
 * Removed MCW support.
 * Removed ScrollDAOView. Use DAOList instead.
 * Removed com.google.foam.experimental package.
