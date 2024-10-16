@@ -15,12 +15,12 @@ Ask questions on the [foam-framework-discuss@googlegroups.com](https://groups.go
 ## FOAM Topics
 * [Introduction to FOAM Programming](https://docs.google.com/presentation/d/1KQkRJOiEBDktgFSa3qlehLFwtogssKbnaHBrZ26mWtk/pub?start=false&loop=false&delayms=3000)
 * [Key Concepts](KeyConcepts)
-* [RISC-y APIs](RISC-y APIs)
+* [RISC-y APIs](RISC-y-APIs)
 * [Coding Style](CodingStyle)
 * [Link Log](LinkLog)
 * [Templates](Templates)
 * [Design Patterns](DesignPatterns)
-* [UI Tests](UI Tests)
+* [UI Tests](UITests)
 * [API Docs](http://foam-framework.github.io/foam/foam/apps/docs/docbrowser.html)
 * [[Deployment]]
 
