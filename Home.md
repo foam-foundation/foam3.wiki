@@ -20,7 +20,7 @@ Ask questions on the [foam-framework-discuss@googlegroups.com](https://groups.go
 * [Link Log](LinkLog)
 * [Templates](Templates)
 * [Design Patterns](DesignPatterns)
-* [UI Tests](UITests)
+* [UI Tests](UI-Tests)
 * [API Docs](http://foam-framework.github.io/foam/foam/apps/docs/docbrowser.html)
 * [[Deployment]]
 
