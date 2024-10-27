@@ -17,3 +17,15 @@ Workspace types:
 3. Calculator - Like a 1-dimensional spreadsheet that resembles a more conventional calculator but with the advantage that if you update a value, then all dependent values will also update.
 
 Future workspace types could include things like a 3D world, databases, text documents, graphs, animation timelines, musical scores or any number of other types of containers.
+
+To run flow, first clone the FOAM3 repository:
+
+    $ git clone https://github.com/kgrgreer/foam3.git
+
+Then start the NANOS server:
+
+    $ ./tools/build.js -Jdemo
+
+Then point your web browser to:
+
+    http://localhost:8080/foam3/src/com/google/flow/index.html
