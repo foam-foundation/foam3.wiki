@@ -16,7 +16,7 @@ Workspace types:
 2. Simple Spreadsheet - A conventional spreadsheet.
 3. Calculator - Like a 1-dimensional spreadsheet that resembles a more conventional calculator but with the advantage that if you update a value, then all dependent values will also update.
 
-Future workspace types could include things like a 3D world, databases, text documents, graphs, animation timelines, musical scores or any number of other types of containers.
+Future workspace types could include things like a 3D world, databases, text documents, slide-shows, graphs, animation timelines, musical scores or any number of other types of containers.
 
 To run flow, first clone the FOAM3 repository:
 
