@@ -12,6 +12,10 @@ This video shows 2D and 3D Turtle graphics:
 
 https://www.youtube.com/watch?v=4wO_RrftJTE
 
+FLOW is written in [FOAM](http://foamdev.com) and this video shows the reactive programming features of FOAM:
+
+https://www.youtube.com/watch?v=-fbq-_H6Lf4
+
 # Workspace types:
 1. 2D Canvas
 2. Simple Spreadsheet - A conventional spreadsheet.
