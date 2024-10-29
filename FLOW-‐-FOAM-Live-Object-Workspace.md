@@ -42,3 +42,9 @@ Then point your web browser to:
 
     http://localhost:8080/foam3/src/com/google/flow/index.html
 
+# Related
+[Potluck - Dynamic documents as personal software](https://www.inkandswitch.com/potluck/)
+
+[Sketch-n-Sketch - Programming + Direct Manipulation + HTML/SVG](https://ravichugh.github.io/sketch-n-sketch/)
+
+[Logo Programming Language](https://en.wikipedia.org/wiki/Logo_(programming_language))
