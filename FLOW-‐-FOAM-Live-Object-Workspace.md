@@ -52,3 +52,5 @@ Then point your web browser to:
 [Sketch-n-Sketch - Programming + Direct Manipulation + HTML/SVG](https://ravichugh.github.io/sketch-n-sketch/)
 
 [Logo Programming Language](https://en.wikipedia.org/wiki/Logo_(programming_language))
+
+[Squeak Smalltalk](https://squeak.org/)
