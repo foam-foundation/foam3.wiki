@@ -46,6 +46,9 @@ Then point your web browser to:
 
     http://localhost:8080/foam3/src/com/google/flow/index.html
 
+# Source Code
+https://github.com/kgrgreer/foam3/tree/development/src/com/google/flow
+
 # Related
 [Potluck - Dynamic documents as personal software](https://www.inkandswitch.com/potluck/)
 
