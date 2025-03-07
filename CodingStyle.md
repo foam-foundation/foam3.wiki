@@ -71,7 +71,7 @@ converted.
 
 Provide property labels when the default labelization of the property name will not be helpful or attractive to users.
 
-If a model has more properties than can be effectively displayed in a `TableView`, then define its `tableProperties` to select the most important fields.
+If a model has more properties than can be effectively displayed in a `TableView`, then define its `tableColumns` to select the most important fields.
 
 ## Line Length
 Line lengths should be 80 characters or less, except for embedded data, like templates or sprites, or when modifying the code to make it fit in less than 80 characters would actually makes it less readable.
