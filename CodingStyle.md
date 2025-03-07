@@ -93,4 +93,4 @@ http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
  * *Modifying prototypes of builtin objects:* Yes, but with extreme care
  * *Visibility (private and protected fields):* Do not use JSDoc annotations.
  * *JavaScript Types:* Include in models instead.
- * *Providing Dependencies With goog.provide:* No, use Model imports and exports (when available).
+ * *Providing Dependencies With goog.provide:* No, use Model imports and exports.
