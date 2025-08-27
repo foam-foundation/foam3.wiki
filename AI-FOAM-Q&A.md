@@ -35,9 +35,8 @@ Wiki pages you might want to explore:
 [DAO Implementations and Persistence (kgrgreer/foam3)](https://deepwiki.com/kgrgreer/foam3/3.3-dao-implementations-and-persistence)
 [Authentication and Authorization (kgrgreer/foam3)](https://deepwiki.com/kgrgreer/foam3/5.3-authentication-and-authorization)
 
-Q. Why is FOAM so fast?
-Answer
-Themes in FOAM are a comprehensive system for controlling the appearance, behavior, and configuration of web applications . The theme system operates through several key components that work together to provide customizable styling and functionality.
+Q. What are FOAM Themes?
+A. Themes in FOAM are a comprehensive system for controlling the appearance, behavior, and configuration of web applications . The theme system operates through several key components that work together to provide customizable styling and functionality.
 
 Core Theme Architecture
 The main theme object is defined in foam.core.theme.Theme, which serves as a central configuration object that "specifies how the web app should look and feel" Theme.js:11-15 . This class implements multiple interfaces including authorization, creation tracking, and enablement awareness Theme.js:17-30 .
