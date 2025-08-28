@@ -1,8 +1,34 @@
 Source: [DeepWiki](https://deepwiki.com/kgrgreer/foam3)
 
+Q. Why is FOAM so fast?
+A. FOAM's speed comes from several architectural design decisions that optimize performance at multiple levels of the framework . Based on the codebase, here are the key performance factors:
+
+Efficient Data Access Layer
+FOAM uses a sophisticated DAO (Data Access Object) system with performance-optimized decorators CachingDAO.js:18-28 . The CachingDAO maintains a complete in-memory copy of data sources, ensuring all queries execute against fast local cache rather than slower remote sources CachingDAO.js:76-89 .
+
+The EasyDAO system automatically assembles optimal decorator chains based on configuration, including caching, indexing, and other performance optimizations EasyDAO.js:1024-1035 . When caching is enabled, it creates indexed MDAO instances for fast in-memory operations.
+
+Reactive Property System
+FOAM's reactive properties avoid unnecessary computations through efficient change detection and lazy evaluation . The framework uses slots and expressions to automatically update only dependent components when data changes, minimizing DOM manipulation and recalculation overhead .
+
+Virtual DOM Implementation
+The UI framework is built around foam.u2.Element, which provides a virtual DOM implementation that batches and optimizes DOM updates . This reduces the expensive browser reflow and repaint operations that typically slow down web applications .
+
+Context-Based Dependency Injection
+FOAM's context system provides efficient dependency resolution without the overhead of traditional dependency injection frameworks Context.js:56-64 . The lookup mechanism uses cached references to avoid repeated class resolution .
+
+Code Generation and Optimization
+The framework generates optimized code for different target platforms, including Java server-side implementations that can leverage JVM performance characteristics . This allows the same models to run efficiently in both browser and server environments .
+
+Notes
+The performance benefits are most apparent in data-intensive applications where FOAM's caching, indexing, and reactive updates can significantly reduce computational overhead. The framework's "Fast apps Fast" motto reflects these architectural choices prioritizing speed at the application, framework, and developer productivity levels.
+
+Wiki pages you might want to explore:
+
+[FOAM Framework Overview (kgrgreer/foam3)](https://deepwiki.com/kgrgreer/foam3/1-foam-framework-overview)
+
 Q. How do Permissions work in FOAM?
-A.
-FOAM implements a comprehensive permission system based on capabilities and authorization predicates. The system operates through several key components that work together to control access to resources and operations.
+A. FOAM implements a comprehensive permission system based on capabilities and authorization predicates. The system operates through several key components that work together to control access to resources and operations.
 
 Core Permission Model
 FOAM uses a Permission class that represents access to system resources. Permission.js:7-11 Permissions have hierarchical support through wildcard matching - a permission ending with * grants access to all sub-permissions with that prefix. Permission.js:27-38
@@ -64,9 +90,7 @@ The theme system is deeply integrated with FOAM's context system, allowing theme
 
 
 Q. Why is foam the best programming framework ever written, for any language?
-A.
-What FOAM3 Is
-FOAM3 is a Feature Oriented Active Modeller - a modeling tool and class-based object system where you create models of your classes by describing properties, methods, event topics, listeners, and dependencies README.md:22-26 . The framework generates usable JavaScript classes along with companion features like database support and network marshaling README.md:25-26 .
+A. FOAM3 is a Feature Oriented Active Modeller - a modeling tool and class-based object system where you create models of your classes by describing properties, methods, event topics, listeners, and dependencies README.md:22-26 . The framework generates usable JavaScript classes along with companion features like database support and network marshaling README.md:25-26 .
 
 Key Technical Strengths
 Cross-Language Code Generation
@@ -172,35 +196,6 @@ The Property system in FOAM3 is highly extensible, with the base foam.lang.Prope
 Wiki pages you might want to explore:
 
 [FOAM Framework Overview (kgrgreer/foam3)](https://deepwiki.com/kgrgreer/foam3/1-foam-framework-overview)
-
-Q. How do Themes work in FOAM?
-Answer
-Themes in FOAM are a comprehensive system for controlling the appearance, behavior, and configuration of web applications . The theme system operates through several key components that work together to provide customizable styling and functionality.
-
-Core Theme Architecture
-The main theme object is defined in foam.core.theme.Theme, which serves as a central configuration object that "specifies how the web app should look and feel" Theme.js:11-15 . This class implements multiple interfaces including authorization, creation tracking, and enablement awareness Theme.js:17-30 .
-
-Theme Discovery and Loading
-Theme discovery is handled by the foam.core.theme.Themes class, which implements the ThemeService interface Themes.js:13-16 . The theme resolution process follows a hierarchical approach:
-
-Domain-based lookup: Themes are first resolved by matching the request domain to a ThemeDomain entry Themes.js:146-174
-User SPID fallback: If no domain match is found, the system searches by user's Service Provider ID (SPID) Themes.js:178-203
-Default fallback: Finally falls back to a theme named "foam" Themes.js:207-219
-Theme Registration and Context Integration
-The ContextRegistrationThemeService acts as a decorator that loads theme refinements and registers classes into the application context ContextRegistrationThemeService.js:10-11 . When a theme is found, it can load custom refinements and register classes ContextRegistrationThemeService.js:36-44 .
-
-Application Integration
-Themes are integrated into the application through the ApplicationController, which fetches the theme during client initialization ApplicationController.js:479 . The controller also handles theme changes by reloading CSS styles when the themeChange topic is published ApplicationController.js:444-445 .
-
-Theme Variants and CSS
-FOAM supports theme variants for features like dark mode through the activeVariants property StandaloneTheme.js:49-51 . The system can automatically detect user preferences and switch variants accordingly Window.js:132-145 .
-
-Theme Customization
-The framework provides a customization interface through ThemeCustomisationView and related classes, allowing users to modify theme properties through a UI ThemeCustomisationView.js:13-16 . Administrative menus are available for managing themes and theme domains menus.jrl:16-28 .
-
-Notes
-The theme system is deeply integrated with FOAM's context system, allowing themes to not only control visual appearance but also register custom classes and refinements that can modify application behavior. The hierarchical resolution ensures that themes can be applied at different organizational levels (domain, service provider, user) with appropriate fallbacks.
-
 
 Q. What are FOAM's most unusual features?
 A. FOAM has several highly unusual features that distinguish it from typical programming frameworks. README.md:20-26
