@@ -81,7 +81,7 @@ Line lengths should be 80 characters or less, except for embedded data, like tem
  * Do not leave trailing unnecessary commas.
  * Except where noted below, FOAM conforms to the Google Javascript Styleguide available at:
 
-http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
+https://google.github.io/styleguide/jsguide.html
 
 ### Exceptions
  * *Constants:* Use the constant feature rather than @const.
