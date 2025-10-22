@@ -78,7 +78,6 @@ https://google.github.io/styleguide/jsguide.html
  * *Method and property definitions:* use Models instead
  * *eval():* Yes, but use FOAM's version which works from whithin packaged-apps
  * *with() {}:* Yes, is needed for scope/context management
- * *Multiline string literals:* use FOAM templates
  * *Modifying prototypes of builtin objects:* Yes, but with extreme care
  * *Visibility (private and protected fields):* Do not use JSDoc annotations.
  * *JavaScript Types:* Include in models instead.
