@@ -1,17 +1,6 @@
 FOAM Coding Style Guidelines
 
 ## Spacing & Indentation
-The FOAM indentation style has only an 'interm' status because it is not the intent
-that FOAM code be formatted by hand.  It doesn't make anymore sense to have a FOAM
-coding style than it does to have an .xsl (Excel Spreadsheet) coding style.  In both
-cases, it should be the responsibility of the tool to properly create and format the
-file.  If one developer prefers to view the FOAM code formatted with a particular tab width,
-while another prefers another, this is just a characteristic of the view, just
-like font face, size, and colours, and shouldn't affect the underlying data-model.  This
-is the normal MVC pattern applied to code.
-
-However, until FOAM transitions over to be fully feature-oriented, has all code Modelled,
-and stored in DAO(s), the following coding standard will be used.
 
 2 space indents with no tab characters.
 
