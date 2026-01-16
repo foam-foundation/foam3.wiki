@@ -57,7 +57,7 @@ Best to watch the [video](https://www.youtube.com/watch?v=n699DWb2TUs) for this 
 
 # Active Models
 
-FOAM objects retain a reference to their Model at run-time, which is why we call them “Active Models”.  This makes data-driven programming easy.  By data-driven, we mean code that that reflects on or interprets an object’s Model at runtime to provide some kind of functionality to any type of Modelled data.  This is the main alternative to code-generation, which we also support.  Examples include a generic DetailView, TableView, various types of DAO’s, JSON adapters, XML Adapters, etc.
+FOAM objects retain a reference to their Model at run-time, which is why we call them “Active Models”.  This makes data-driven programming easy.  By data-driven, we mean code that reflects on or interprets an object’s Model at runtime to provide some kind of functionality to any type of Modelled data.  This is the main alternative to code-generation, which we also support.  Examples include a generic DetailView, TableView, various types of DAO’s, JSON adapters, XML Adapters, etc.
 
 Ex.
 
@@ -90,16 +90,10 @@ Ex.
 FOAM’s Meta-Model is its own Model.  Normally you have models described by a meta-model and that meta-model may be described by a smaller weaker meta-meta-model, and you might even have a meta-meta-meta-model, on until it no longer becomes worthwhile.  FOAM avoids this downward spiral by looping back on itself.  
 
 Ex.
-> Model.model_ === Model;
-true
+> foam.lang.Model.model_.id;
+'foam.lang.Model'
 
-The trick to this is bootstrapping.  We start with a simple hand-coded BootstrapModel and then the real (Meta)Model which is it’s own (MetaMeta)Model.  We then use the BootstrapModel to compile the Model half-way and then use the Model to compile itself the rest of the way.  We have a line of code which reads:
-
-Model = Model.create(Model)
-
-Which would be the equivalent of writing a C compiler in C and then using a bootstrap compiler to compile and replace itself with:
-
-cc cc.c -o cc
+This is enabled by FOAM's clever bootstrapping technique of using refinements to start with a simple model and then incrementally improve it in place.
 
 That FOAM bootstraps itself in this way is the primary reason why it is so small and uniform.
 
